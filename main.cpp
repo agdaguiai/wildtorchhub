@@ -32,16 +32,42 @@ void absolute_diff() {
     (void)diff;
 }
 
+void count_bits() {
+    unsigned int n = 0b10110101u;
+    int bits = 0;
+    while (n != 0) {
+        bits += static_cast<int>(n & 1u);
+        n >>= 1;
+    }
+    (void)bits;
+}
+
+void digit_sum() {
+    int n = 9081;
+    int total = 0;
+    while (n > 0) {
+        total += n % 10;
+        n /= 10;
+    }
+    (void)total;
+}
+
 extern "C" int mellow_hollow();
-extern "C" void mellow_harbor();
-extern "C" void hidden_boulder();
+extern "C" void quiet_harbor();
+extern "C" void cobalt_canyon();
+extern "C" void radiant_beacon();
+extern "C" void lunar_bridge();
 
 int main() {
     collect_triples();
     digit_product();
     reverse_text();
     absolute_diff();
-    mellow_harbor();
-    hidden_boulder();
+    count_bits();
+    digit_sum();
+    quiet_harbor();
+    cobalt_canyon();
+    radiant_beacon();
+    lunar_bridge();
     return mellow_hollow();
 }
