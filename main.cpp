@@ -9,16 +9,6 @@ void collect_triples() {
     (void)total;
 }
 
-void digit_product() {
-    int n = 2345;
-    int product = 1;
-    while (n > 0) {
-        product *= (n % 10);
-        n /= 10;
-    }
-    (void)product;
-}
-
 void reverse_text() {
     std::string text = "signal";
     std::string rev;
@@ -66,23 +56,20 @@ void factorial_sum() {
 }
 
 extern "C" int mellow_hollow();
-extern "C" void cobalt_crescent();
-extern "C" void amber_cove();
-extern "C" void lucid_vale();
-extern "C" void silver_spruce();
+extern "C" void cobalt_grove();
+extern "C" void golden_kite();
+extern "C" void placid_summit();
 
 int main() {
     collect_triples();
-    digit_product();
     reverse_text();
     absolute_diff();
     count_bits();
     digit_sum();
     triangular_number();
     factorial_sum();
-    cobalt_crescent();
-    amber_cove();
-    lucid_vale();
-    silver_spruce();
+    cobalt_grove();
+    golden_kite();
+    placid_summit();
     return mellow_hollow();
 }
