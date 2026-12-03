@@ -52,11 +52,24 @@ void digit_sum() {
     (void)total;
 }
 
+void triangular_number() {
+    int n = 12;
+    int tri = n * (n + 1) / 2;
+    (void)tri;
+}
+
+void factorial_sum() {
+    int acc = 0;
+    int fact = 1;
+    for (int i = 1; i <= 6; ++i) { fact *= i; acc += fact; }
+    (void)acc;
+}
+
 extern "C" int mellow_hollow();
-extern "C" void quiet_harbor();
-extern "C" void cobalt_canyon();
-extern "C" void radiant_beacon();
-extern "C" void lunar_bridge();
+extern "C" void cobalt_crescent();
+extern "C" void amber_cove();
+extern "C" void lucid_vale();
+extern "C" void silver_spruce();
 
 int main() {
     collect_triples();
@@ -65,9 +78,11 @@ int main() {
     absolute_diff();
     count_bits();
     digit_sum();
-    quiet_harbor();
-    cobalt_canyon();
-    radiant_beacon();
-    lunar_bridge();
+    triangular_number();
+    factorial_sum();
+    cobalt_crescent();
+    amber_cove();
+    lucid_vale();
+    silver_spruce();
     return mellow_hollow();
 }
